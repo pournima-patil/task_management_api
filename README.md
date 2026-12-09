@@ -35,3 +35,33 @@ task_management_api/
 ├── manage.py
 ├── requirements.txt
 └── README.md
+```
+Local Setup & Installation
+Clone the repository
+
+Bash
+git clone [https://github.com/pournima-patil/task_management_api.git](https://github.com/pournima-patil/task_management_api.git)
+cd task_management_api
+Create and activate a virtual environment
+
+Bash
+python -m venv venv
+# Windows
+venv\Scripts\activate
+# macOS/Linux
+source venv/bin/activate
+Install dependencies
+
+Bash
+pip install fastapi uvicorn sqlalchemy psycopg2-binary python-jose passlib[bcrypt]
+Apply database migrations
+
+Bash
+python manage.py makemigrations
+python manage.py migrate
+Run the development server
+
+Bash
+python manage.py runserver
+The API will be available at http://127.0.0.1:8000/.
+
